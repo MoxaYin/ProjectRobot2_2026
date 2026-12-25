@@ -1,4 +1,4 @@
-# Product backog and acceptance criteria
+# Product backlog and acceptance criteria
 
 Product owner: Zhou Xinyi (also acts as Scrum Master and developer in this individual project).
 
