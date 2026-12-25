@@ -1,0 +1,8 @@
+[project]
+name = "projectrobot2-2026"
+version = "1.0.0"
+description = "Local face-recognition prototype for a micro:bit robot"
+requires-python = ">=3.10"
+
+[tool.unittest]
+start-directory = "tests"
