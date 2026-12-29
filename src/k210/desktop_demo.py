@@ -22,7 +22,7 @@ def main():
         print("ENROL", frame, decode_frame(encode_frame(frame.message_type, frame.value)))
     decision = session.recognise(people[1])
     frame = decision.as_frame()
-    print("MATCH", decision.kind.value, decision.slot, round(decision.score, 3), decode_frame(frame))
+    print("MATCH", decision.kind.value, decision.slot, round(decision.score, 3), decode_frame(encode_frame(frame.message_type, frame.value)))
     unknown = FaceObservation((0.7, 0.7, 0.0), b"unknown", 0.92)
     print("UNKNOWN", session.recognise(unknown).as_frame())
     print("HASH", session.hash_status_frame(b"crop-two", 2))

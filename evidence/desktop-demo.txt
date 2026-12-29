@@ -1,3 +1,7 @@
 ENROL Frame(ENROLL, 1) Frame(ENROLL, 1)
 ENROL Frame(ENROLL, 2) Frame(ENROLL, 2)
 ENROL Frame(ENROLL, 3) Frame(ENROLL, 3)
+MATCH match 1 1.0 Frame(MATCH, 2)
+UNKNOWN Frame(NO_MATCH, 0)
+HASH Frame(HASH_OK, 2)
+CLEAR Frame(CLEAR, 0) remaining 0
