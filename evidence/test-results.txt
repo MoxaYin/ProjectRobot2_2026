@@ -1,0 +1,14 @@
+test_invalid_checksum (test_protocol.ProtocolTests.test_invalid_checksum) ... ok
+test_invalid_start (test_protocol.ProtocolTests.test_invalid_start) ... ok
+test_round_trip (test_protocol.ProtocolTests.test_round_trip) ... ok
+test_value_is_bounded (test_protocol.ProtocolTests.test_value_is_bounded) ... ok
+test_enrols_no_more_than_three_slots (test_session.FaceSessionTests.test_enrols_no_more_than_three_slots) ... ok
+test_hash_status_and_clear (test_session.FaceSessionTests.test_hash_status_and_clear) ... ok
+test_low_quality_is_rejected_and_not_matched (test_session.FaceSessionTests.test_low_quality_is_rejected_and_not_matched) ... ok
+test_recognises_enrolled_face (test_session.FaceSessionTests.test_recognises_enrolled_face) ... ok
+test_unknown_face_returns_no_match (test_session.FaceSessionTests.test_unknown_face_returns_no_match) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
