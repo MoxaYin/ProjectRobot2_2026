@@ -1,0 +1,8 @@
+Branch list after role merges:
+  developer
+* main
+  product-owner
+  scrum-master
+
+Acceptance: product-owner, scrum-master, developer and main remain present.
+Merge rule: no role branch is deleted.
